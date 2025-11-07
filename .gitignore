@@ -1,0 +1,9 @@
+cat << 'EOF' > .gitignore
+# Ignore large data and local stuff
+data/
+*.csv
+*.joblib
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+EOF
